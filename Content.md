@@ -1,144 +1,10 @@
 # Software Requirements Specification
 
-# Version 1.0
+Version 1.0
+January 25, 2023
 
-# \<\<Annotated Version\>\>
 
-# April 15, 2004
 
-# Web Publishing System
-
-# Joan Teamleader
-
-# Paul Adams
-
-# Bobbie Baker
-
-# Charles Charlie
-
-# Submitted in partial fulfillment
-
-# Of the requirements of
-
-# CS 310 Software Engineering
-
-\<\<Any comments inside double brackets such as these are _not_ part of this SRS but are comments upon this SRS example to help the reader understand the point being made.
-
-Refer to the SRS Template for details on the purpose and rules for each section of this document.
-
-This work is based upon the submissions of the Spring 2004 CS 310. The students who submitted these team projects were Thomas Clay, Dustin Denney, Erjon Dervishaj, Tiffanie Dew, Blake Guice, Jonathan Medders, Marla Medders, Tammie Odom, Amro Shorbatli, Joseph Smith, Jay Snellen, Chase Tinney, and Stefanie Watts. \>\>
-
-# Table of Contents
-
-[Table of Contents i](# __RefHeading___ Toc77487619)
-
-[List of Figures ii](# __RefHeading___ Toc77487620)
-
-[1.0. Introduction 1](# __RefHeading___ Toc77487621)
-
-[1.1. Purpose 1](# __RefHeading___ Toc77487622)
-
-[1.2. Scope of Project 1](# __RefHeading___ Toc77487623)
-
-[1.3. Glossary 2](# __RefHeading___ Toc77487624)
-
-[1.4. References 2](# __RefHeading___ Toc77487625)
-
-[1.5. Overview of Document 2](# __RefHeading___ Toc77487626)
-
-[2.0.Overall Description 4](# __RefHeading___ Toc77487627)
-
-[2.1System Environment 4](# __RefHeading___ Toc77487628)
-
-[2.2Functional Requirements Specification 5](# __RefHeading___ Toc77487629)
-
-[2.2.1Reader Use Case 5](# __RefHeading___ Toc77487630)
-
-[Use case: Search Article 5](# __RefHeading___ Toc77487631)
-
-[2.2.2Author Use Case 6](# __RefHeading___ Toc77487632)
-
-[Use case: Submit Article 6](# __RefHeading___ Toc77487633)
-
-[2.2.3Reviewer Use Case 7](# __RefHeading___ Toc77487634)
-
-[Use case: Submit Review 7](# __RefHeading___ Toc77487635)
-
-[2.2.4Editor Use Cases 8](# __RefHeading___ Toc77487636)
-
-[Use case: Update Author 8](# __RefHeading___ Toc77487637)
-
-[Use case: Update Reviewer 9](# __RefHeading___ Toc77487638)
-
-[Use case: Update Article 9](# __RefHeading___ Toc77487639)
-
-[Use case: Receive Article 10](# __RefHeading___ Toc77487640)
-
-[Use case: Assign Reviewer 11](# __RefHeading___ Toc77487641)
-
-[Use case: Receive Review 11](# __RefHeading___ Toc77487642)
-
-[Use case: Check Status 12](# __RefHeading___ Toc77487643)
-
-[Use case: Send Response 12](# __RefHeading___ Toc77487644)
-
-[Use case: Send Copyright 13](# __RefHeading___ Toc77487645)
-
-[Use case: Remove Article 14](# __RefHeading___ Toc77487646)
-
-[Use case: Publish Article 14](# __RefHeading___ Toc77487647)
-
-[2.3User Characteristics 15](# __RefHeading___ Toc77487648)
-
-[2.4Non-Functional Requirements 15](# __RefHeading___ Toc77487649)
-
-[3.0.Requirements Specification 17](# __RefHeading___ Toc77487650)
-
-[3.1External Interface Requirements 17](# __RefHeading___ Toc77487651)
-
-[3.2Functional Requirements 17](# __RefHeading___ Toc77487652)
-
-[3.2.1Search Article 17](# __RefHeading___ Toc77487653)
-
-[3.2.2Communicate 18](# __RefHeading___ Toc77487654)
-
-[3.2.3Add Author 18](# __RefHeading___ Toc77487655)
-
-[3.2.4Add Reviewer 19](# __RefHeading___ Toc77487656)
-
-[3.2.5Update Person 19](# __RefHeading___ Toc77487657)
-
-[3.2.6Update Article Status 20](# __RefHeading___ Toc77487658)
-
-[3.2.7Enter Communication 20](# __RefHeading___ Toc77487659)
-
-[3.2.8Assign Reviewer 21](# __RefHeading___ Toc77487660)
-
-[3.2.9Check Status 21](# __RefHeading___ Toc77487661)
-
-[3.2.10Send Communication 22](# __RefHeading___ Toc77487662)
-
-[3.2.11Publish Article 22](# __RefHeading___ Toc77487663)
-
-[3.2.12Remove Article 23](# __RefHeading___ Toc77487664)
-
-[3.3Detailed Non-Functional Requirements 23](# __RefHeading___ Toc77487665)
-
-[3.3.1Logical Structure of the Data 23](# __RefHeading___ Toc77487666)
-
-[3.3.2Security 25](# __RefHeading___ Toc77487667)
-
-[Index 26](# __RefHeading___ Toc77487668)
-
-# List of Figures
-
-[Figure 1 - System Environment 4](# __RefHeading___ Toc77487669)
-
-[Figure 2 - Article Submission Process 6](# __RefHeading___ Toc77487670)
-
-[Figure 3 - Editor Use Cases 8](# __RefHeading___ Toc77487671)
-
-[Figure 4 - Logical Structure of the Article Manager Data 23](# __RefHeading___ Toc77487672)
 
 # 1.0. Introduction
 
@@ -184,10 +50,7 @@ Both sections of the document describe the same software product in its entirety
 
 # 2.0. Overall Description
 
-## 2 ![](RackMultipart20230125-1-8zjy4d_html_ad0dbebaf9b765da.gif)
- .1 System Environment
-
-**Figure 1 - System Environment**
+## 2.1 System Environment
 
 The Web Publishing System has four active actors and one cooperating system.
 
@@ -202,9 +65,6 @@ This section outlines the use cases for each of the active readers separately. T
 ### 2.2.1 Reader Use Case
 
 #### Use case: Search Article
-
-**D ![](RackMultipart20230125-1-8zjy4d_html_b907f9fc2c7a97e3.gif)
- iagram:**
 
 **Brief Description**
 

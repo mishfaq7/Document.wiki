@@ -212,10 +212,6 @@ Before this use case can be initiated, the Editor has already accessed the main 
 
 This use case extends the _Update_ _Article_ use case.
 
-**Diagram:**
-
-![](RackMultipart20230125-1-8zjy4d_html_c65ae6f7aebf173c.gif)
-
 **Brief Description**
 
 The Editor assigns one or more reviewers to an article.
@@ -234,12 +230,9 @@ Before this use case can be initiated, the Editor has already accessed the artic
 
 **Xref:** Section 3.2.8, Assign Reviewer
 
-#### U ![](RackMultipart20230125-1-8zjy4d_html_72b125513a5efd05.gif)
- se case: Receive Review
+#### Use case: Receive Review
 
 This use case extends the _Update_ _Article_ use case.
-
-**Diagram:**
 
 **Brief Description**
 
@@ -260,9 +253,6 @@ Before this use case can be initiated, the Editor has already accessed the artic
 
 #### Use case: Check Status
 
-**D ![](RackMultipart20230125-1-8zjy4d_html_e31d7493ae933832.gif)
- iagram:**
-
 **Brief Description**
 
 The Editor checks the status of all active articles.
@@ -282,9 +272,6 @@ Before this use case can be initiated, the Editor has already accessed the main 
 #### Use case: Send Response
 
 This use case extends the _Update_ _Article_ use case.
-
-**D ![](RackMultipart20230125-1-8zjy4d_html_8d0ea13122d5ce2b.gif)
- iagram:**
 
 **Brief Description**
 
@@ -307,8 +294,7 @@ This use case extends the _Update_ _Article_ use case.
 
 **Diagram:**
 
-**B ![](RackMultipart20230125-1-8zjy4d_html_601cec21efa41cca.gif)
- rief Description**
+**Brief Description**
 
 The Editor sends a copyright form to an Author.
 
@@ -326,10 +312,6 @@ Before this use case can be initiated, the Editor has already accessed the artic
 #### Use case: Remove Article
 
 This use case extends the _Update_ _Article_ use case.
-
-![](RackMultipart20230125-1-8zjy4d_html_ff9a83aa80c49bd2.gif)
-
-**Diagram:**
 
 **Brief Description**
 
@@ -351,8 +333,6 @@ Before this use case can be initiated, the Editor has already accessed the artic
 #### Use case: Publish Article
 
 This use case extends the _Update_ _Article_ use case.
-
-![](RackMultipart20230125-1-8zjy4d_html_beb1ea1a561a9228.gif)
 
 **Diagram:**
 

@@ -1,7 +1,7 @@
 # Software Requirements Specification
 
-Version 1.0 
-January 25, 2023
+| Version 1.0 | January 25, 2023 |
+| --- | --- |
 
 
 

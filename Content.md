@@ -134,16 +134,6 @@ Before this use case can be initiated, the Reviewer has already connected to the
 
 The Editor has the following sets of use cases:
 
-**F ![](RackMultipart20230125-1-8zjy4d_html_e378972dd1a9c3db.gif)
- igure 3 - Editor Use Cases**
-
-**Update**  **Information use cases**
-
-#### U ![](RackMultipart20230125-1-8zjy4d_html_49b4c9814a31640c.gif)
- se case: Update Author
-
-**Diagram:**
-
 **Brief Description**
 
 The Editor enters a new Author or updates information about a current Author.
@@ -162,10 +152,6 @@ Before this use case can be initiated, the Editor has already accessed the main 
 **Xref:** Section 3.2.3, Add Author; Section 3.2.5 Update Person
 
 #### Use case: Update Reviewer
-
-**Diagram:**
-
-![](RackMultipart20230125-1-8zjy4d_html_d3d683895208a188.gif)
 
 **Brief Description**
 
@@ -187,10 +173,6 @@ Before this use case can be initiated, the Editor has already accessed the main 
 
 #### Use case: Update Article
 
-**Diagram:**
-
-![](RackMultipart20230125-1-8zjy4d_html_99ff800538de13ed.gif)
-
 **Brief Description**
 
 The Editor enters information about an existing article.
@@ -208,11 +190,6 @@ Before this use case can be initiated, the Editor has already accessed the main 
 **Xref:** Section 3.2.6, Update Article Status
 
 **Handle Article**  **use cases**
-
-#### U ![](RackMultipart20230125-1-8zjy4d_html_19d6454f4c71b2ff.gif)
- se case: Receive Article
-
-**Diagram:**
 
 **Brief Description**
 

@@ -92,8 +92,7 @@ The _Article_ _Submission Process_ state-transition diagram summarizes the use c
 
 In case of multiple authors, this term refers to the _principal author_, with whom all communication is made.
 
-#### U ![](RackMultipart20230125-1-8zjy4d_html_32f3016131f9f53.gif)
- se case: Submit Article
+#### Use case: Submit Article
 
 **Diagram:**
 
@@ -115,10 +114,6 @@ Before this use case can be initiated, the Author has already connected to the O
 ### 2.2.3 Reviewer Use Case
 
 #### Use case: Submit Review
-
-**Diagram:**
-
-![](RackMultipart20230125-1-8zjy4d_html_e9c22f3ca2c8c1a.gif)
 
 **Brief Description**
 
